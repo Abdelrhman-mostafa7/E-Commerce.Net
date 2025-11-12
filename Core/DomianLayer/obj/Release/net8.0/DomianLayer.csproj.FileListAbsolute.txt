@@ -1,0 +1,12 @@
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\DomianLayer\bin\Release\net8.0\DomianLayer.deps.json
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\DomianLayer\bin\Release\net8.0\DomianLayer.dll
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\DomianLayer\bin\Release\net8.0\DomianLayer.pdb
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\DomianLayer\obj\Release\net8.0\DomianLayer.csproj.AssemblyReference.cache
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\DomianLayer\obj\Release\net8.0\DomianLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\DomianLayer\obj\Release\net8.0\DomianLayer.AssemblyInfoInputs.cache
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\DomianLayer\obj\Release\net8.0\DomianLayer.AssemblyInfo.cs
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\DomianLayer\obj\Release\net8.0\DomianLayer.csproj.CoreCompileInputs.cache
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\DomianLayer\obj\Release\net8.0\DomianLayer.dll
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\DomianLayer\obj\Release\net8.0\refint\DomianLayer.dll
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\DomianLayer\obj\Release\net8.0\DomianLayer.pdb
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\DomianLayer\obj\Release\net8.0\ref\DomianLayer.dll

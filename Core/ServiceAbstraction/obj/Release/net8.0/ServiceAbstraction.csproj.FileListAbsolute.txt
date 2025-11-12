@@ -1,0 +1,15 @@
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\ServiceAbstraction\bin\Release\net8.0\ServiceAbstraction.deps.json
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\ServiceAbstraction\bin\Release\net8.0\ServiceAbstraction.dll
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\ServiceAbstraction\bin\Release\net8.0\ServiceAbstraction.pdb
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\ServiceAbstraction\bin\Release\net8.0\Shared.dll
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\ServiceAbstraction\bin\Release\net8.0\Shared.pdb
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\ServiceAbstraction\obj\Release\net8.0\ServiceAbstraction.csproj.AssemblyReference.cache
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\ServiceAbstraction\obj\Release\net8.0\ServiceAbstraction.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\ServiceAbstraction\obj\Release\net8.0\ServiceAbstraction.AssemblyInfoInputs.cache
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\ServiceAbstraction\obj\Release\net8.0\ServiceAbstraction.AssemblyInfo.cs
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\ServiceAbstraction\obj\Release\net8.0\ServiceAbstraction.csproj.CoreCompileInputs.cache
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\ServiceAbstraction\obj\Release\net8.0\ServiceA.44E702FF.Up2Date
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\ServiceAbstraction\obj\Release\net8.0\ServiceAbstraction.dll
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\ServiceAbstraction\obj\Release\net8.0\refint\ServiceAbstraction.dll
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\ServiceAbstraction\obj\Release\net8.0\ServiceAbstraction.pdb
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Core\ServiceAbstraction\obj\Release\net8.0\ref\ServiceAbstraction.dll

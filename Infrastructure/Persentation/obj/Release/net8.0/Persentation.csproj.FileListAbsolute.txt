@@ -1,0 +1,17 @@
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Infrastructure\Persentation\bin\Release\net8.0\Persentation.deps.json
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Infrastructure\Persentation\bin\Release\net8.0\Persentation.dll
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Infrastructure\Persentation\bin\Release\net8.0\Persentation.pdb
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Infrastructure\Persentation\bin\Release\net8.0\ServiceAbstraction.dll
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Infrastructure\Persentation\bin\Release\net8.0\Shared.dll
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Infrastructure\Persentation\bin\Release\net8.0\ServiceAbstraction.pdb
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Infrastructure\Persentation\bin\Release\net8.0\Shared.pdb
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Infrastructure\Persentation\obj\Release\net8.0\Persentation.csproj.AssemblyReference.cache
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Infrastructure\Persentation\obj\Release\net8.0\Persentation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Infrastructure\Persentation\obj\Release\net8.0\Persentation.AssemblyInfoInputs.cache
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Infrastructure\Persentation\obj\Release\net8.0\Persentation.AssemblyInfo.cs
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Infrastructure\Persentation\obj\Release\net8.0\Persentation.csproj.CoreCompileInputs.cache
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Infrastructure\Persentation\obj\Release\net8.0\Persenta.DF5DDCDF.Up2Date
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Infrastructure\Persentation\obj\Release\net8.0\Persentation.dll
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Infrastructure\Persentation\obj\Release\net8.0\refint\Persentation.dll
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Infrastructure\Persentation\obj\Release\net8.0\Persentation.pdb
+C:\Users\Rana Hatem\Desktop\E-CommerceWebAPPC44G01Solution\Infrastructure\Persentation\obj\Release\net8.0\ref\Persentation.dll
